@@ -9,7 +9,7 @@ description = "Personal assistant with source inputs, shared memory, web views a
 readme = "README.md"
 requires-python = ">=3.10"
 license = {file = "LICENSE"}
-dependencies = ["wechat-reader @ git+https://github.com/wq19901103wq/wechat-reader.git@6199908652f01a63bc3ec61582ba065943f55030"]
+dependencies = ["wechat-reader @ git+https://github.com/wq19901103wq/wechat-reader.git@98e9a66f7956ae3d4a7c06ce38e9f0c7cd79d4ba"]
 
 [project.urls]
 Repository = "https://github.com/wq19901103wq/personal-context"
